@@ -1,0 +1,24 @@
+{
+
+    "user1" : {
+
+        "name": "Manju",
+        "email": "manju@gmail.com"
+    },
+    "user2" : {
+
+        "name": "Manju",
+        "email": "manju@gmail.com"
+    },
+    "user3" : {
+
+        "name": "Manju",
+        "email": "manju@gmail.com"
+    },
+    "user4" : {
+
+        "name": "Manju",
+        "email": "manju@gmail.com"
+    }
+
+}
